@@ -3,7 +3,7 @@
   "id": "filesystem-mcp",
   "name": "Filesystem MCP Server",
   "type": "mcp",
-  "version": "1.0.0",
+  "version": "2.4.3",
   "description": "Give Claude structured read/write access to local directories",
   "verified": true,
   "tags": [
@@ -20,8 +20,8 @@
   "install": {
     "runtime": "npx",
     "package": "@modelcontextprotocol/server-filesystem",
-    "version": "1.0.0",
-    "sha256": "ca60ed89a0acdf91a77a54ba21b1c41ea62e801c360320877035fa20ec4909ae",
+    "version": "2.4.3",
+    "sha256": "dd56121cefdb0744d4b7ae2b67417f4cc54330189eb408ecb8fa4c6a08ea252c",
     "mcp_command": "npx",
     "mcp_args": [
       "-y",

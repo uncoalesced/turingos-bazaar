@@ -1,0 +1,2 @@
+- **filesystem-mcp**: bumped `1.0.0` -> `2.4.3` (SHA-256: `dd56121cefdb0744...`)
+- **memory-mcp**: bumped `1.0.0` -> `2.2.3` (SHA-256: `df4ea4ed996e109f...`)
